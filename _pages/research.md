@@ -41,17 +41,22 @@ For publications, see [Publications]({{ '/publications/' | relative_url }}).
 
 ### Students I work with
 
-* **Donghang Li** — Master student, MIT
 * **Zhoufu Wang** — Undergraduate student, NTU
-* **Mingyi He** — Master student, MIT
 * **Jiahao Shu** — Master student, CMU
-* **Yize Cai** — Phd student, HKUST GZ
-* **Lidan Cao** — Phd student, HKUST GZ
+* **Penglong Zhu** — Undergraduate student, NUS
+* **Lezhi He** — Undergraduate student, Wuhan University
+* **Ye Jiang** — Master student, Southeast University
+* **Donghang Li** — Master student, MIT
+* **Mingyi He** — Master student, MIT
 
-### Previously mentored
+
+### Previously mentored or co-mentored
 
 * **Ray Lay** — Undergraduate student, SUTD
+* **Jingtao Shen** — Undergraduate student, NUS
 * **Weibing Wang** — Master student, MIT
+* **Yize Cai** — Phd student, HKUST GZ
+* **Lidan Cao** — Phd student, HKUST GZ
 
 
 
